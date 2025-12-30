@@ -1,0 +1,1 @@
+This is a list of considerations for the Verification (front-end). Priority is marked from P0 (most critical), P1 (must have), and P2 (should have)
